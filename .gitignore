@@ -1,0 +1,28 @@
+# Environment files
+config/config.php
+
+# Uploads
+assets/images/uploads/*
+!assets/images/uploads/.gitkeep
+
+# Logs
+*.log
+error.log
+access.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+debug_orders.php
+debug_dashboard.php
+add_order_features.sql
+courier_settings.sql

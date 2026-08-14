@@ -1,0 +1,18 @@
+# Pearlora Jewellery - robots.txt
+# Allow all crawlers
+
+User-agent: *
+Allow: /
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /setup_
+Disallow: /check_
+Disallow: /assets/css/
+Disallow: /assets/js/
+
+# Sitemap location
+Sitemap: https://pearlorabd.shop/sitemap.xml
